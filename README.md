@@ -4,12 +4,12 @@ Claude plugins for product managers, from The AI PM Hub.
 
 ## Plugins
 
-- **[product-sense-interview](plugin/skills/product-sense-interview)** — an
+- **[product-sense-interview](skills/product-sense-interview)** — an
   interactive PM interview coach for product-sense / product-design
   questions, built strictly on the frameworks in *Cracking the PM Interview*
   (Gayle Laakmann McDowell & Jackie Bavaro). Coaches one step at a time and
   saves a structured write-up.
-- **[pm-mock-interview](plugin/skills/pm-mock-interview)** — runs a realistic,
+- **[pm-mock-interview](skills/pm-mock-interview)** — runs a realistic,
   pressure-tested PM product-design mock interview: plays a tough but fair
   interviewer, then gives a rubric scorecard, a hire verdict, and one
   concrete drill to work on next.
@@ -28,8 +28,8 @@ Or, without the marketplace, copy the skill folder you want directly into
 your personal skills directory:
 
 ```bash
-cp -r plugin/skills/product-sense-interview ~/.claude/skills/
-cp -r plugin/skills/pm-mock-interview ~/.claude/skills/
+cp -r skills/product-sense-interview ~/.claude/skills/
+cp -r skills/pm-mock-interview ~/.claude/skills/
 ```
 
 (Use `.claude/skills/` inside a specific project instead of `~/.claude/skills/`
@@ -40,19 +40,6 @@ to scope it to that project.)
 ```
 npx skills add oferregev81pt/productsense
 ```
-
-Or copy the rule file(s) you want into your project's rules directory:
-
-```bash
-mkdir -p .cursor/rules
-cp cursor/product-sense-interview.mdc .cursor/rules/
-cp cursor/pm-mock-interview.mdc .cursor/rules/
-```
-
-The `product-sense-interview` rule references the worked examples at
-`plugin/skills/product-sense-interview/references/book-examples.md`
-— copy that file alongside it (or adjust the relative path) if you move it
-elsewhere.
 
 ## Usage
 
