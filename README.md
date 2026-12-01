@@ -19,7 +19,7 @@ Claude plugins for product managers, from The AI PM Hub.
 ### Claude Code
 
 ```
-/plugin marketplace add oferregev81pt/productsense
+/plugin marketplace add oferregev81pt/pm-interview-coach
 /plugin install product-sense-interview@ai-pm-hub
 /plugin install pm-mock-interview@ai-pm-hub
 ```
@@ -38,7 +38,7 @@ to scope it to that project.)
 ### Cursor (and other Agent-Skills-compatible tools)
 
 ```
-npx skills add oferregev81pt/productsense
+npx skills add oferregev81pt/pm-interview-coach
 ```
 
 ## Usage
