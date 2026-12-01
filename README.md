@@ -20,8 +20,7 @@ Claude plugins for product managers, from The AI PM Hub.
 
 ```
 /plugin marketplace add oferregev81pt/pm-interview-coach
-/plugin install product-sense-interview@ai-pm-hub
-/plugin install pm-mock-interview@ai-pm-hub
+/plugin install pm-interview-coach@pm-interview-coach
 ```
 
 Or, without the marketplace, copy the skill folder you want directly into
